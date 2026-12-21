@@ -4,7 +4,6 @@
 
 ![Version](https://img.shields.io/badge/version-v1.3.0-green)
 ![Platform](https://img.shields.io/badge/platform-Android-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
 
 ---
 
@@ -62,9 +61,4 @@ Contributions, bug reports, and feature requests are welcome! Feel free to check
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
 4. Push to the branch (`git push origin feature/AmazingFeature`).
 5. Open a Pull Request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+6. 
