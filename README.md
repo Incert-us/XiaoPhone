@@ -1,6 +1,6 @@
 # XiaoPhone
 
-**XiaoPhone** is a modern, sleek dialer and contacts application designed to deliver a smooth, fluid calling experience inspired by the native dialer interface. Built with a strong focus on visual polish, responsive animations, and a refined **Liquid Glass** UI, XiaoPhone combines familiar usability with fresh, practical features.
+**XiaoPhone** is a modern, sleek dialer and contacts application designed to deliver a smooth, fluid calling experience inspired by the native dialer interface. Built with a strong focus on visual polish, responsive animations, and a refined **Soft glass** UI, XiaoPhone combines familiar usability with fresh, practical features.
 
 ![Version](https://img.shields.io/badge/version-v1.3.0-green)
 ![Platform](https://img.shields.io/badge/platform-Android-brightgreen)
@@ -10,7 +10,7 @@
 ## 🎬 Preview
 
 <p align="center">
-  <img src="dialer-animation.gif" alt="XiaoPhone Liquid Glass Dialer Animation" width="320" />
+  <img src="dialer-animation.gif" alt="XiaoPhone Soft glass Dialer Animation" width="320" />
 </p>
 <p align="center">
   <img src="Call-Screen.png" alt="XiaoPhone Active Call Screen" width="320" />
@@ -21,7 +21,7 @@
 ## ✨ Key Features
 
 - **Fluid & Native-Like Animations:** Smooth, carefully crafted transitions and micro-interactions tailored to closely mirror the feel of the original dialer experience.
-- **Liquid Glass UI:** Polished translucent and frosted-glass visual effects engineered for clarity, depth, and seamless navigation across every screen.
+- **Soft glass UI:** Polished translucent and frosted-glass visual effects engineered for clarity, depth, and seamless navigation across every screen.
 - **Complete Contact Management:** Full control over your contacts, including quick editing (**Edit Contact**), adding new entries, and streamlined browsing.
 - **Modern & Lightweight Design:** Clean layout focused on speed, legibility, and effortless daily use.
 
@@ -35,8 +35,6 @@ Because XiaoPhone is distributed outside the Google Play Store, please follow th
 2. **Allow Unknown Sources:** If prompted, enable **"Install unknown apps"** for your browser or file manager in your device settings.
 3. **Google Play Protect Notice:** If a security warning appears during installation, tap **"Install without scanning"** to continue, or temporarily pause Play Protect scanning.
 4. **Grant Permissions:** On first launch, please accept all requested permissions (Phone, Contacts, Call Logs) to ensure all features function properly.
-
-> **Note:** If you are coming from an older build or test version under a previous name, please **completely uninstall** the old version before installing XiaoPhone, as the package name has changed.
 
 ---
 
