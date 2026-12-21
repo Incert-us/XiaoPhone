@@ -11,8 +11,10 @@
 ## 🎬 Preview
 
 <p align="center">
-  <img src="dialer-animation.gif" alt="XiaoPhone Liquid Glass Dialer Animation" width="280" />
-  <img src="Call-Screen.png" alt="XiaoPhone Active Call Screen" width="280" />
+  <img src="dialer-animation.gif" alt="XiaoPhone Liquid Glass Dialer Animation" width="320" />
+</p>
+<p align="center">
+  <img src="Call-Screen.png" alt="XiaoPhone Active Call Screen" width="320" />
 </p>
 
 ---
